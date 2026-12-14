@@ -31,18 +31,18 @@ Plugins/**/Intermediate/
 # ==== Claude Code local settings ====
 .claude/settings.local.json
 
-# ==== droguel58: base UE 5.8 Third Person template content ====
+# ==== droguelNN (droguel58 = UE 5.8, droguel59 = UE 5.9, ...): base Third Person template content ====
 # Only files changed or added relative to the template are tracked.
 # Template content that was modified must be added with `git add -f <file>`;
 # once tracked, further changes are picked up normally.
-droguel58/Content/Characters/
-droguel58/Content/Input/
-droguel58/Content/LevelPrototyping/
-droguel58/Content/ThirdPerson/
-droguel58/Content/Variant_Combat/
-droguel58/Content/Variant_Platforming/
-droguel58/Content/Variant_SideScrolling/
-droguel58/Content/__ExternalActors__/
-droguel58/Content/__ExternalObjects__/
-droguel58/Content/Collections/
-droguel58/Content/Developers/
+droguel[0-9][0-9]/Content/Characters/
+droguel[0-9][0-9]/Content/Input/
+droguel[0-9][0-9]/Content/LevelPrototyping/
+droguel[0-9][0-9]/Content/ThirdPerson/
+droguel[0-9][0-9]/Content/Variant_Combat/
+droguel[0-9][0-9]/Content/Variant_Platforming/
+droguel[0-9][0-9]/Content/Variant_SideScrolling/
+droguel[0-9][0-9]/Content/__ExternalActors__/
+droguel[0-9][0-9]/Content/__ExternalObjects__/
+droguel[0-9][0-9]/Content/Collections/
+droguel[0-9][0-9]/Content/Developers/
