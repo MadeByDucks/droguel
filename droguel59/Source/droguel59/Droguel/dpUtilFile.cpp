@@ -7,7 +7,6 @@
 #include <vector>
 #include "dpUtilString.h"
 #include "dpUtilLog.h"
-#include <Windows.h>
 
 
 
@@ -302,7 +301,7 @@ std::string CUtilFile::patchPath(std::string fname)
 bool CUtilFile::createDir(std::string dirname)
 {
     //bool bSuccess = ((CreateDirectory(dirname.c_str(), NULL) || ERROR_ALREADY_EXISTS == GetLastError()));
-    bool bSuccess = ((CreateDirectory( CUtilString::s2ws(dirname).c_str(), NULL ) || ERROR_ALREADY_EXISTS == GetLastError()));
+    bool bSuccess = ((CreateDirectoryW( CUtilString::s2ws(dirname).c_str(), NULL ) || ERROR_ALREADY_EXISTS == GetLastError()));
     return bSuccess;
 }
 
@@ -547,7 +546,7 @@ bool CUtilFile::isDir(std::string fname)
     //LPCWSTR lpcwstr_fname = wfname.c_str();
     //DWORD attribs = GetFileAttributes(lpcwstr_fname);
     //DWORD attribs = GetFileAttributes(fname.c_str());
-    DWORD attribs = GetFileAttributes( CUtilString::s2ws(fname).c_str());
+    DWORD attribs = GetFileAttributesW( CUtilString::s2ws(fname).c_str());
 
     if ((attribs & FILE_ATTRIBUTE_DIRECTORY) != 0)
         return true;
@@ -572,7 +571,7 @@ std::string CUtilFile::fileAttribString(std::string fname)
     //LPCWSTR lpcwstr_fname = wfname.c_str();
     //DWORD attribs = GetFileAttributes(lpcwstr_fname);
     //DWORD attribs = GetFileAttributes(fname.c_str());
-    DWORD attribs = GetFileAttributes( CUtilString::s2ws(fname).c_str());
+    DWORD attribs = GetFileAttributesW( CUtilString::s2ws(fname).c_str());
 
     if ((attribs & FILE_ATTRIBUTE_ARCHIVE) != 0)
         output = "<Archive>";

@@ -1,7 +1,11 @@
 #include "dpUtilShell.h"
 #include "dpUtilLog.h"
 #include "dpUtilString.h"
-#include <windows.h> //ShellExecute  //Shell32.lib ShellExecuteExW
+// Windows headers through UE's wrapper (a raw windows.h leaks macros into engine headers
+// in unity builds); shellapi.h for ShellExecuteEx, left out by WIN32_LEAN_AND_MEAN.
+#include "Windows/AllowWindowsPlatformTypes.h"
+#include <shellapi.h>
+#include "Windows/HideWindowsPlatformTypes.h"
 
 //=============================================================================
 dpUtilShell::dpUtilShell( void )

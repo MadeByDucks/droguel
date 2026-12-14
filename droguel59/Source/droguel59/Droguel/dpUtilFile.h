@@ -2,7 +2,9 @@
 
 #include <string>
 #include <vector>
-#include <Windows.h>
+// Windows.h through UE's wrapper: a raw include leaks macros such as PlaySound
+// into engine headers in unity builds.
+#include "Windows/WindowsHWrapper.h"
 
 class CUtilFile
 {
